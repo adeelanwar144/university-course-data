@@ -219,7 +219,7 @@
         "Introduction to Computer Science online tutor"
       ],
       "canonicalUrl": "https://yoursite.com/harvard/computer-science/csci-s-50",
-      "scrapedAt": "2026-12-03T01:56:52.462Z",
+      "scrapedAt": "2026-12-04T04:05:00.140Z",
       "dataSource": "https://cs50.harvard.edu/college/2026/summer/syllabus/",
       "verified": true
     },
@@ -441,7 +441,7 @@
         "Introduction to Artificial Intelligence with Python online tutor"
       ],
       "canonicalUrl": "https://yoursite.com/harvard/computer-science/csci-s-51",
-      "scrapedAt": "2026-12-03T01:56:52.464Z",
+      "scrapedAt": "2026-12-04T04:05:00.141Z",
       "dataSource": "https://cs50.harvard.edu/ai/",
       "verified": true
     },
@@ -663,7 +663,7 @@
         "Web Programming with Python and JavaScript online tutor"
       ],
       "canonicalUrl": "https://yoursite.com/harvard/computer-science/csci-s-33a",
-      "scrapedAt": "2026-12-03T01:56:52.466Z",
+      "scrapedAt": "2026-12-04T04:05:00.142Z",
       "dataSource": "https://cs50.harvard.edu/web/",
       "verified": true
     }
